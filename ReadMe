@@ -1,0 +1,18 @@
+What is Phishing?
+
+Phishing is an online scam where attackers pretend to be trusted people or companie to trick you into sharing sensitive information
+such as passwordss, bank details, or on-time codes usually through fake emails, text messages, social media, or websites that look real, often using urgent or scary messages to pressure you
+into clicking links or downloading files, which can lead to stolen accounts, financial loss, or identity theft.
+
+Today we will simulate how phishing is created.
+
+Disclaimer: This content is intended for educational purposes only.
+ 
+Requirements:
+
+VirtualBox
+Kali Linux
+
+or you can use ParrotOS
+
+
